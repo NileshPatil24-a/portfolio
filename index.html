@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nilesh Patil — AI & Backend Engineer specializing in LLM Agents, LangGraph, RAG Pipelines, FastAPI, and Cloud MLOps." />
+  <title>Nilesh Patil | AI & Backend Engineer</title>
+  <link rel="icon" type="image/png" href="name-logo.png" />
+
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <!-- Interactive Neural Network Canvas Background -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
+  <!-- Glass Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <img src="name-logo.png" alt="NP Logo" class="brand-logo" />
+        <span class="brand-text">nilesh<span class="accent">.ai</span></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#hero" class="nav-link active">Home</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Tech Stack</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="NileshResume.pdf" download class="btn btn-outline btn-sm">
+          <i data-lucide="download" class="icon-sm"></i>
+          <span>Resume</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Associate Operations Intern @ CodeChef &bull; Bengaluru, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building Autonomous <br />
+            <span class="gradient-text" id="typewriter">AI Agents &amp; RAG Systems</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            I'm <strong>Nilesh Patil</strong>, an AI &amp; Backend Engineer focused on shipping practical ML, Deep Learning, and LLM multi-agent workflows, semantic RAG pipelines, and scalable FastAPI services deployed on Docker &amp; AWS.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <i data-lucide="arrow-right" class="icon-sm"></i>
+            </a>
+            <a href="NileshResume.pdf" target="_blank" class="btn btn-glass">
+              <i data-lucide="file-text" class="icon-sm"></i>
+              <span>View Resume PDF</span>
+            </a>
+          </div>
+
+          <div class="social-bar">
+            <a href="https://github.com/NileshPatil24-a" target="_blank" rel="noopener" class="social-pill">
+              <i data-lucide="github" class="icon-sm"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-pill">
+              <i data-lucide="linkedin" class="icon-sm"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://leetcode.com" target="_blank" rel="noopener" class="social-pill">
+              <i data-lucide="code-2" class="icon-sm"></i>
+              <span>LeetCode</span>
+            </a>
+            <button class="social-pill copy-btn" data-copy="nileshbhilapatil123@gmail.com" title="Copy Email">
+              <i data-lucide="copy" class="icon-sm"></i>
+              <span id="copy-label">nileshbhilapatil123@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Terminal Card -->
+        <div class="hero-terminal reveal">
+          <div class="terminal-window tilt-card">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">nilesh@ai-agent:~</span>
+              <span class="terminal-badge">ONLINE</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="term-line"><span class="prompt">$</span> whoami</div>
+              <div class="term-output">Nilesh Patil — AI &amp; Backend Engineer (B.Tech AIML, 8.1 CGPA)</div>
+              <div class="term-line"><span class="prompt">$</span> cat stack.json</div>
+              <div class="term-output code-block">{
+  "agents": ["LangGraph", "LangChain", "MCP", "Gemini", "Ollama"],
+  "automation": ["Playwright", "WhatsApp-Web.js"],
+  "backend": ["FastAPI", "SQLAlchemy", "PostgreSQL", "JWT"],
+  "mlops": ["Docker", "AWS EC2/S3", "CI/CD", "DVC"]
+}</div>
+              <div class="term-line"><span class="prompt">$</span> ./run_diagnostics.sh</div>
+              <div class="term-output success">&#10003; Threat Detection Pipeline: 94.0% Accuracy<br />&#10003; SVKM DSA Olympiad: 2nd Place Winner<br />&#10003; Ready for production deployment.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- KPI Metrics Bar -->
+      <div class="container metrics-grid reveal">
+        <div class="metric-card tilt-card">
+          <div class="metric-value" data-target="94" data-suffix="%">0%</div>
+          <div class="metric-label">ML Threat Detection Accuracy</div>
+        </div>
+        <div class="metric-card tilt-card">
+          <div class="metric-value">2nd Place</div>
+          <div class="metric-label">DSA Olympiad @ SVKM Dhule</div>
+        </div>
+        <div class="metric-card tilt-card">
+          <div class="metric-value">8.1 / 10</div>
+          <div class="metric-label">B.Tech AIML Cumulative GPA</div>
+        </div>
+        <div class="metric-card tilt-card">
+          <div class="metric-value">Multi-Agent</div>
+          <div class="metric-label">LangGraph + Gemini Automation</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 01. EXPERIENCE</span>
+          <h2 class="section-title">Professional Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="glass-card tilt-card">
+              <div class="card-top">
+                <div>
+                  <h3 class="role-title">Associate, Operations Intern</h3>
+                  <p class="company-name">CodeChef</p>
+                </div>
+                <span class="date-pill">Aug 2026 – Present &bull; Bengaluru, India</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Designed coding problems and DSA-based assessments for competitive programming contests, technical evaluations, and student activities.</li>
+                <li>Managed day-to-day operations, cohort tracking, and MIS reporting across participating institutions in the CodeChef College Program.</li>
+                <li>Coordinated with college faculty and internal teams to streamline assessment workflows, data collection, and reporting.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-marker secondary"></div>
+            <div class="glass-card tilt-card">
+              <div class="card-top">
+                <div>
+                  <h3 class="role-title">AI Intern</h3>
+                  <p class="company-name secondary">Autom8x (A8X)</p>
+                </div>
+                <span class="date-pill">Jun 2026 – Jul 2026 &bull; San Jose, CA (Remote)</span>
+              </div>
+              <ul class="bullet-list">
+                <li>Developed AI-powered applications integrating Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and workflow automation.</li>
+                <li>Built FastAPI backend services and REST APIs with data processing pipelines using LangChain, Ollama, Hugging Face models, and vector databases.</li>
+                <li>Implemented prompt engineering and evaluated LLM responses to improve output accuracy and reliability in production pipelines.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header flex-between reveal">
+          <div>
+            <span class="section-tag">// 02. ENGINEERING SHOWCASE</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <div class="filter-group" id="project-filters">
+            <button class="filter-btn active" data-filter="all">All Systems</button>
+            <button class="filter-btn" data-filter="agents">AI Agents</button>
+            <button class="filter-btn" data-filter="mlops">MLOps &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card tilt-card reveal" data-category="agents">
+            <div class="project-header">
+              <span class="project-year">2026 &bull; Multi-Agent Automation</span>
+              <div class="project-links">
+                <a href="https://github.com/NileshPatil24-a" target="_blank" rel="noopener" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">CodeChef Assessment Support Automation System</h3>
+
+            <div class="case-study">
+              <div class="case-box problem">
+                <span class="case-label">Problem Occurred</span>
+                <p>During live college coding exams, students frequently got auto-blocked due to tab switching. Support engineers had to manually read hundreds of WhatsApp messages/screenshots and unblock students one-by-one across contest pages, causing critical exam delays.</p>
+              </div>
+              <div class="case-box solution">
+                <span class="case-label">Architecture &amp; Solution</span>
+                <p>Engineered a multi-operator automation system using a <strong>LangGraph</strong> workflow where engineers pair WhatsApp via QR code, select college groups, and enter daily contest codes. Incoming text or image requests trigger <strong>Gemini</strong> multimodal extraction, isolated <strong>Playwright</strong> Chrome browser sessions to check and unblock students across active contests, status verification, and automated replies directly to teachers.</p>
+              </div>
+            </div>
+
+            <div class="tag-cloud">
+              <span>Python</span>
+              <span>LangGraph</span>
+              <span>Gemini API</span>
+              <span>Playwright</span>
+              <span>FastAPI</span>
+              <span>React</span>
+              <span>MCP</span>
+              <span>WhatsApp-Web.js</span>
+              <span>SQLAlchemy</span>
+              <span>JWT</span>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card tilt-card reveal" data-category="mlops">
+            <div class="project-header">
+              <span class="project-year emerald">2025 – 2026 &bull; Cloud MLOps</span>
+              <div class="project-links">
+                <a href="https://github.com/NileshPatil24-a" target="_blank" rel="noopener" class="live-link">
+                  <span>Live Demo</span>
+                  <i data-lucide="arrow-up-right" class="icon-sm"></i>
+                </a>
+                <a href="https://github.com/NileshPatil24-a" target="_blank" rel="noopener" aria-label="GitHub Repo">
+                  <i data-lucide="github"></i>
+                </a>
+              </div>
+            </div>
+
+            <h3 class="project-title">Network Security — Threat Detection System</h3>
+
+            <div class="case-study">
+              <div class="case-box problem">
+                <span class="case-label">Problem Occurred</span>
+                <p>Inspecting large volumes of network traffic manually to identify cyber intrusions was slow, error-prone, and generated excessive false alarms.</p>
+              </div>
+              <div class="case-box solution">
+                <span class="case-label">Architecture &amp; Solution</span>
+                <p>Built an automated end-to-end Machine Learning pipeline (data ingestion, validation, preprocessing, model training, and evaluation) detecting threats with <strong>94% accuracy</strong>. Deployed via a Dockerized <strong>FastAPI</strong> bulk-prediction REST API on <strong>AWS EC2</strong> backed by <strong>AWS S3</strong>, <strong>MongoDB</strong>, and automated <strong>CI/CD</strong>.</p>
+              </div>
+            </div>
+
+            <div class="tag-cloud">
+              <span>Python</span>
+              <span>Scikit-learn</span>
+              <span>FastAPI</span>
+              <span>Docker</span>
+              <span>AWS EC2</span>
+              <span>AWS S3</span>
+              <span>MongoDB</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>CI/CD</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">// 03. TECHNICAL ARSENAL</span>
+          <h2 class="section-title">Skills &amp; Infrastructure</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="glass-card skill-box tilt-card reveal">
+            <div class="skill-head">
+              <i data-lucide="bot" class="skill-icon cyan"></i>
+              <h3>Generative AI &amp; Agents</h3>
+            </div>
+            <div class="tag-cloud">
+              <span>Gemini</span><span>OpenAI</span><span>Llama</span><span>Hugging Face</span>
+              <span>Ollama</span><span>RAG</span><span>AI Agents</span><span>Multimodal Vision</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card reveal">
+            <div class="skill-head">
+              <i data-lucide="workflow" class="skill-icon indigo"></i>
+              <h3>LLM &amp; Automation</h3>
+            </div>
+            <div class="tag-cloud">
+              <span>LangChain</span><span>LangGraph</span><span>MCP</span>
+              <span>Playwright</span><span>WhatsApp-Web.js</span><span>FAISS</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card reveal">
+            <div class="skill-head">
+              <i data-lucide="brain-circuit" class="skill-icon emerald"></i>
+              <h3>ML, DL &amp; NLP</h3>
+            </div>
+            <div class="tag-cloud">
+              <span>Scikit-learn</span><span>Keras</span><span>Transformers</span>
+              <span>Embeddings</span><span>Semantic Search</span><span>NumPy</span><span>Pandas</span><span>Matplotlib</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card reveal">
+            <div class="skill-head">
+              <i data-lucide="server" class="skill-icon amber"></i>
+              <h3>Backend &amp; Databases</h3>
+            </div>
+            <div class="tag-cloud">
+              <span>FastAPI</span><span>REST APIs</span><span>SQLAlchemy</span><span>Pydantic</span>
+              <span>JWT Auth</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>DBMS</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card reveal">
+            <div class="skill-head">
+              <i data-lucide="cloud" class="skill-icon sky"></i>
+              <h3>Cloud &amp; DevOps</h3>
+            </div>
+            <div class="tag-cloud">
+              <span>Docker</span><span>AWS EC2</span><span>AWS S3</span>
+              <span>CI/CD</span><span>DVC</span><span>Git</span><span>GitHub</span>
+            </div>
+          </div>
+
+          <div class="glass-card skill-box tilt-card reveal">
+            <div class="skill-head">
+              <i data-lucide="terminal" class="skill-icon rose"></i>
+              <h3>Core Languages &amp; CS</h3>
+            </div>
+            <div class="tag-cloud">
+              <span>Python</span><span>Java</span><span>Data Structures &amp; Algorithms</span>
+              <span>OOPS</span><span>Browser Automation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Honors -->
+    <section id="education" class="section">
+      <div class="container two-col-grid">
+        <div class="glass-card tilt-card reveal">
+          <span class="section-tag">// 04. EDUCATION</span>
+          <h3 class="edu-degree">B.Tech in Artificial Intelligence &amp; Machine Learning</h3>
+          <p class="edu-college">R. C. Patel Institute of Technology, Shirpur, India</p>
+          <div class="edu-badges">
+            <span class="badge-mono">2023 – 2027</span>
+            <span class="badge-emerald">Cumulative GPA: 8.1 / 10.0</span>
+          </div>
+        </div>
+
+        <div class="glass-card tilt-card reveal">
+          <span class="section-tag amber">// 05. HONORS &amp; ACHIEVEMENTS</span>
+          <h3 class="edu-degree">2nd Place — DSA Olympiad</h3>
+          <p class="edu-college">SVKM, Dhule</p>
+          <p class="edu-desc">
+            Awarded runner-up position for algorithmic problem-solving speed, optimal time/space complexity engineering, and competitive programming proficiency.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-banner glass-card reveal">
+          <span class="section-tag">// 06. CONNECT</span>
+          <h2 class="contact-title">Let's Engineer Intelligent Systems</h2>
+          <p class="contact-sub">
+            Open to AI Engineering, Backend Architecture, and LLM Agent development roles across Bengaluru, Dhule, and Remote teams.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:nileshbhilapatil123@gmail.com" class="btn btn-primary">
+              <i data-lucide="mail" class="icon-sm"></i>
+              <span>nileshbhilapatil123@gmail.com</span>
+            </a>
+            <a href="tel:+919158244041" class="btn btn-glass">
+              <i data-lucide="phone" class="icon-sm"></i>
+              <span>+91 9158244041</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Nilesh Patil. Built with clean HTML, CSS &amp; Vanilla JS.</p>
+      <p class="mono">Dhule / Bengaluru, India</p>
+    </div>
+  </footer>
+
+  <!-- Modular JavaScript -->
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
