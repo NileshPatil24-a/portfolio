@@ -314,6 +314,63 @@ body {
   border-color: var(--accent-cyan);
 }
 
+
+/* Hero Visual Stack & Portrait Card */
+.hero-visual-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.profile-card {
+  position: relative;
+  padding: 6px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.55), rgba(129, 140, 248, 0.45), rgba(52, 211, 153, 0.45));
+  box-shadow: 0 24px 55px rgba(6, 9, 19, 0.7), 0 0 35px rgba(56, 189, 248, 0.16);
+}
+
+.profile-frame {
+  position: relative;
+  border-radius: 17px;
+  overflow: hidden;
+  background: #090d1a;
+  aspect-ratio: 4 / 4.2;
+  max-height: 360px;
+}
+
+.profile-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 14%;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.profile-card:hover .profile-photo {
+  transform: scale(1.03);
+}
+
+.profile-overlay-tag {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: rgba(6, 9, 19, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-primary);
+}
+
 /* Terminal Card */
 .terminal-window {
   background: rgba(9, 13, 26, 0.92);
